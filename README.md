@@ -45,3 +45,32 @@ bank-management-system/
 - File Handling
 - Custom Exceptions
 - Modular Programming
+
+
+## How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/farhanwahab/bank-management-system.git
+```
+
+2. Navigate to the folder
+
+```bash
+cd bank-management-system
+```
+
+3. Run
+
+```bash
+python main.py
+```
+
+## Future Improvements
+
+- GUI using Tkinter
+- Database integration with SQLite/MySQL
+- User authentication
+- Transaction history
+- Interest calculation
